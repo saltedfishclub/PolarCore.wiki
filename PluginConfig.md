@@ -12,7 +12,7 @@ public class MyConfig extends PluginConfig {
 保存：  
 ```java
         File f = new File(this.getDataFolder().getAbsolutePath() + "/config.json");
-        MyConfig config = new MyConfig(this);
+        MyConfig config = new MyConfig(this);  //this是插件实例
         if (!f.exists()) {
             config.saveConfig();
         }
