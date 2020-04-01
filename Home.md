@@ -4,8 +4,8 @@ Welcome to the PolarCore wiki!
  - [安装插件](https://github.com/saltedfishclub/PolarCore/wiki/%E5%AE%89%E8%A3%85%E6%8F%92%E4%BB%B6)
  - [安全系统](https://github.com/saltedfishclub/PolarCore/wiki/PolarSecurity)  
  - [基础命令集](https://github.com/saltedfishclub/PolarBase)
- - [MiraiWrapper](https://github.com/saltedfishclub/MiraiWrapper)
-如果你是一位狗开发，基于用户阅读的顺序额外扩展以下内容： 
+ - [MiraiWrapper](https://github.com/saltedfishclub/MiraiWrapper)  
+如果你是一位狗开发，基于用户阅读的顺序额外扩展以下内容：   
  - [编译JavaDoc](https://github.com/saltedfishclub/PolarCore/wiki/%E7%BC%96%E8%AF%91-JavaDoc)
  - [编写Java插件](https://github.com/saltedfishclub/PolarCore/wiki/%E7%BC%96%E5%86%99-Java-%E6%8F%92%E4%BB%B6)
  - [读写配置](https://github.com/saltedfishclub/PolarCore/wiki/PluginConfig)
