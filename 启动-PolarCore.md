@@ -48,3 +48,5 @@
   ]
 }
 ```
+注意：PolarCore 并不携带任何基础命令（除了内置模块和fallback）  
+如果需要基础的命令模块请前往[PolarBase](https://github.com/saltedfishclub/PolarBase)
