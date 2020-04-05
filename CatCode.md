@@ -4,7 +4,6 @@ CatCode（猫码） 是 PolarCore 中的约定。它本身是一个占位符，�
 - [Image:URL(Base64)/ImageID]
 - [At:UserID]
 - [AtAll]
-- [Face:FaceID] (EMoji,FaceID既Emoji的Unicode编号)
 - [Plain:Text] (纯文本，通常不需要手动指定格式)
 
 所有Wrappers应当实现猫码标准。
