@@ -5,6 +5,5 @@ CatCode（猫码） 是 PolarCore 中的约定。它本身是一个占位符，�
 - [At:UserID]
 - [AtAll]
 - [Plain:Text] (纯文本，通常不需要手动指定格式)
-- [Quote:MsgID] (回复)
 
 所有Wrappers应当实现猫码标准。
