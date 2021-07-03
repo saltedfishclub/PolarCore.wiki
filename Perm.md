@@ -13,7 +13,7 @@ MyPerm.class:
 public class MyPerm extends Perm {
     @Override
     public Result hasPermission(User user, Result regexResult) {
-        if (user.getUserName() == "LxnsNB") {
+        if (user.getUserName().equals( "LxnsNB" )) {
             return Result.SUCCEED;
         }
         return Result.FAILED; //Result.BANNED 表示被禁止使用这个权限
